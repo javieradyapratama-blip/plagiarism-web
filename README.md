@@ -1,8 +1,6 @@
 # 🛡️ PLAGIX — Check Beyond Words
 
-Sistem deteksi plagiarisme berbasis konteks, struktur argumen, dan gaya penulisan akademik.
-Dibuat untuk Praktikum 10–11 Technopreneurship for AI — IPB University, 2026.
-Tim: **Triple HelIX** (Javier Adya Pratama, Athaya Nasywa, Aydin Riefky).
+PLAGIX adalah sistem deteksi plagiarisme berbasis AI yang memanfaatkan Grok API untuk menganalisis kemiripan semantik dan konteks antar dokumen, sehingga mampu mengidentifikasi potensi plagiarisme yang tidak hanya bergantung pada kesamaan kata secara langsung.
 
 ---
 
