@@ -15,8 +15,7 @@ Tim: **Triple HelIX** (Javier Adya Pratama, Athaya Nasywa, Aydin Riefky).
 ✅ **Figma Mockup Pack** 9 halaman HTML siap import via plugin `html.to.design`
 ✅ **Tutorial** menjalankan + push GitHub (di bawah)
 
-> ⚠️ Sesuai permintaan: fitur **match destinasi pakai AI tidak diimplementasi**. Skor plagiarisme dihasilkan oleh algoritma simulasi (mock) deterministik berdasarkan ukuran & nama file. Kuis tetap berfungsi penuh.
-
+> ⚠️ Versi saat ini menggunakan Grok API untuk menganalisis kemiripan semantik antar dokumen. Skor plagiarisme dan penjelasan hasil analisis dihasilkan melalui respons AI dari Grok.
 ---
 
 ## 📁 Struktur Project
